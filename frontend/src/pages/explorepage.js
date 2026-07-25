@@ -24,6 +24,11 @@ function ExplorePage({ searchResults }) {
       desc: "Improve your communication skills.",
       img: "/course31.png",
     },
+    "Scholership Test": {
+      title: "Scholership Test",
+      desc: "Improve your Scholership skills.",
+      img: "/course32.png",
+    },
   };
 
   

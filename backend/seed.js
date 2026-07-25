@@ -526,7 +526,228 @@ mongoose.connect(process.env.MONGO_URI)
       "An instant message (DM)"
     ],
     "correctAnswer": "A written manual or email"
-  }
+  },
+  // ScholerShip exam Questions 
+  {
+    "exam": "Scholership Test",
+    "question": "'मुलगा' या शब्दाचा विरुद्धार्थी शब्द कोणता?",
+    "options": [
+      "मुलगी",
+      "स्त्री",
+      "आई",
+      "बहीण"
+    ],
+    "correctAnswer": "मुलगी"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "'आकाश' या शब्दाचा समानार्थी शब्द निवडा.",
+    "options": [
+      "गगन",
+      "सागर",
+      "धरती",
+      "पर्वत"
+    ],
+    "correctAnswer": "गगन"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "पुढीलपैकी शुद्ध शब्द कोणता?",
+    "options": [
+      "पिक्षा",
+      "परीक्षा",
+      "परिक्षा",
+      "पारिक्षा"
+    ],
+    "correctAnswer": "परीक्षा"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "'नाकापेक्षा मोती जड' या म्हणीचा अर्थ काय?",
+    "options": [
+      "मोती खूप महाग असणे",
+      "मुख्य वस्तूंपेक्षा गौण वस्तूची किंमत जास्त वाटणे",
+      "नाकात मोती घालणे",
+      "मोत्याचा दागिना तयार करणे"
+    ],
+    "correctAnswer": "मुख्य वस्तूंपेक्षा गौण वस्तूची किंमत जास्त वाटणे"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "'मुले मैदानावर खेळत आहेत.' या वाक्यातील नाम ओळखा.",
+    "options": [
+      "आहेत",
+      "खेळत",
+      "मुले",
+      "वर"
+    ],
+    "correctAnswer": "मुले"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "Choose the word that is OPPOSITE in meaning to 'Ancient'.",
+    "options": [
+      "Old",
+      "Modern",
+      "Historic",
+      "Aged"
+    ],
+    "correctAnswer": "Modern"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "Identify the correct plural form of the word 'Child'.",
+    "options": [
+      "Childs",
+      "Children",
+      "Childes",
+      "Childrens"
+    ],
+    "correctAnswer": "Children"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "What is the meaning of the idiom 'A piece of cake'?",
+    "options": [
+      "A birthday celebration",
+      "A slice of bakery item",
+      "A very easy task",
+      "A sweet reward"
+    ],
+    "correctAnswer": "A very easy task"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "Choose the correctly spelled word.",
+    "options": [
+      "Neccessary",
+      "Necessary",
+      "Necesary",
+      "Neccesary"
+    ],
+    "correctAnswer": "Necessary"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "Fill in the blank with the correct preposition: 'The cat jumped ______ the wall.'",
+    "options": [
+      "over",
+      "under",
+      "in",
+      "at"
+    ],
+    "correctAnswer": "over"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "What is the place value of 7 in the number 4,782?",
+    "options": [
+      "70",
+      "700",
+      "7,000",
+      "7"
+    ],
+    "correctAnswer": "700"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "A farmer had 1,250 apples. He sold 875 apples. How many apples are left with him?",
+    "options": [
+      "375",
+      "425",
+      "325",
+      "475"
+    ],
+    "correctAnswer": "375"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "Which of the following fractions is equivalent to 1/2?",
+    "options": [
+      "2/5",
+      "3/6",
+      "4/10",
+      "1/4"
+    ],
+    "correctAnswer": "3/6"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "Find the perimeter of a square whose side is 8 cm long.",
+    "options": [
+      "16 cm",
+      "24 cm",
+      "32 cm",
+      "64 cm"
+    ],
+    "correctAnswer": "32 cm"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "If 1 notebook costs ₹15, how much will 8 notebooks cost?",
+    "options": [
+      "₹100",
+      "₹120",
+      "₹135",
+      "₹140"
+    ],
+    "correctAnswer": "₹120"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "Complete the word relationship: Dog : Puppy :: Cat : ______",
+    "options": [
+      "Cub",
+      "Kitten",
+      "Calf",
+      "Foal"
+    ],
+    "correctAnswer": "Kitten"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "Find the odd one out among the given options.",
+    "options": [
+      "Circle",
+      "Square",
+      "Triangle",
+      "Cube"
+    ],
+    "correctAnswer": "Cube"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "Complete the number pattern: 5, 10, 20, 40, ______",
+    "options": [
+      "50",
+      "60",
+      "80",
+      "100"
+    ],
+    "correctAnswer": "80"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "If CAT is coded as 3120 based on alphabet order (A=1, B=2...), how will DOG be coded?",
+    "options": [
+      "4157",
+      "4147",
+      "3157",
+      "4158"
+    ],
+    "correctAnswer": "4157"
+  },
+  {
+    "exam": "Scholership Test",
+    "question": "If North becomes East in a direction transformation, what will West become?",
+    "options": [
+      "South",
+      "North",
+      "East",
+      "West"
+    ],
+    "correctAnswer": "North"
+  },
     ]);
 
     console.log("Data inserted successfully");

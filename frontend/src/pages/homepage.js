@@ -20,10 +20,15 @@ function HomePage({ searchResults }) {
       img: "/course2.png",
     },
     "English Communication Skill": {
-      title: "English Communication Skill",
-      desc: "Practice english Communication",
+      title: "English Communication",
+      desc: "Improve your communication skills.",
       img: "/course31.png",
     },
+    "Scholership Test": {
+      title: "Scholership Test",
+      desc: "Improve your Scholership skills.",
+      img:"/course32.png",
+    }
   };
 
   
