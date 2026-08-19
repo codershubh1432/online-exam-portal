@@ -28,7 +28,17 @@ function HomePage({ searchResults }) {
       title: "Scholership Test",
       desc: "Improve your Scholership skills.",
       img:"/course32.png",
-    }
+    },
+    "DSA Test": {
+      title: "DSA Prepration",
+      desc: "Coming Soon.",
+      img: "/image2.png",
+    },
+    "Aptitude Prepration": {
+      title: "Aptitude Prepration",
+      desc: "Coming Soon.",
+      img: "/image.png",
+    },
   };
 
   
@@ -59,10 +69,10 @@ function HomePage({ searchResults }) {
   
   const uniqueExams = searchResults && searchResults.length > 0
     ? [...new Set(searchResults.map(item => item.exam))]
-    : Object.keys(examDetails); // show all if no search
+    : Object.keys(examDetails); 
 
   return (
-    <div className="container-fluid p-0" style={{ marginTop: "70px" }}>
+    <div className="container-fluid p-0" style={{ marginTop: "58px" }}>
 
       
       {message && (
@@ -78,6 +88,7 @@ function HomePage({ searchResults }) {
           alt="Hero"
           className="img-fluid w-100"
           style={{ height: "50vh", objectFit: "cover" }}
+          
         />
 
         <div className="position-absolute top-50 end-0 translate-middle-y text-end text-white pe-5">
@@ -97,14 +108,15 @@ function HomePage({ searchResults }) {
   }}
   className="btn btn-dark mt-3 px-4 py-2"
 >
-  Explore Tests
-</button>
+  Get Started
+</button> 
+
         </div>
       </div>
 
       
-      <div className="container mt-5">
-        <h5 className="mb-4">Available Exams</h5>
+       <div className="container mt-4">
+        <h5 className="mb-4"><strong>Available Exams</strong></h5>
 
         <div className="row">
 
@@ -132,7 +144,7 @@ function HomePage({ searchResults }) {
                      
                       
 
-<button
+{/* <button
   onClick={() => {
     const token = localStorage.getItem("token");
 
@@ -146,7 +158,7 @@ function HomePage({ searchResults }) {
   className="btn btn-dark mt-3 px-4 py-2"
 >
   Explore Tests
-</button>
+</button> */}
                     </div>
                   </div>
                 </div>

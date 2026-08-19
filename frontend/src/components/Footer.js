@@ -1,6 +1,6 @@
 function Footer() {
   return (
-    <footer className="bg-light py-5 mt-auto">
+    <footer className="bg-light py-4 mt-auto">
       <div className="container">
 
         

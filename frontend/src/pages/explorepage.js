@@ -37,7 +37,7 @@ const handleStart = (examType) => {
 
   if (!token) {
     setType("warning");
-    setMessage("Please login first... Redirecting");
+    setMessage("Please SignUp & login first... Redirecting");
 
     
     localStorage.setItem("redirectAfterLogin", "/explore");
@@ -70,9 +70,10 @@ const handleStart = (examType) => {
 
   
       <div className="text-center mb-5">
+        <br />
         <h2 className="fw-bold">Explore Tests</h2>
         <p className="text-muted">
-          Choose a test and start practicing instantly 
+        <b>Choose a test and start practicing instantly</b>
         </p>
       </div>
 
